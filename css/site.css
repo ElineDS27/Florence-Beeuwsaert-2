@@ -1,4 +1,4 @@
-:root{--or:#FF4000;--bo:#391515;--ro:#E6D6C2;--cr:#F6F1EA;--sa:#E6D6C2;--pad:clamp(20px,4vw,56px);--r:clamp(26px,3.2vw,44px)}
+:root{--or:#FF4000;--bo:#391515;--ro:#E6D6C2;--cr:#F6F1EA;--sa:#E6D6C2;--pad:clamp(20px,4vw,56px);--r:3px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cr);color:var(--bo);font-family:"Albert Sans",system-ui,sans-serif;font-weight:300;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -31,7 +31,7 @@ h1,h2,h3,.disp{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weigh
 .hero-title h1{font-size:1em;line-height:1;white-space:nowrap}
 .hero-title .script{position:absolute;right:.02em;top:-.6em;font-size:.5em;color:var(--cr);transform:rotate(-3deg);white-space:nowrap}
 .hero-title sup{font-family:"Albert Sans",sans-serif;font-size:.2em;font-weight:400;vertical-align:top;position:relative;top:.3em;letter-spacing:0}
-.hero-slogan{position:absolute;z-index:2;left:0;right:0;bottom:30px;text-align:center;font-size:15px;font-weight:400}
+.hero-slogan{position:absolute;z-index:2;left:0;right:0;bottom:30px;text-align:center;font-size:21px;font-weight:400}
 .hero-title div,.hero-slogan{transition:opacity 1.2s ease .5s,transform 1.2s ease .5s}
 .js .hero:not(.go) .hero-title div{opacity:0;transform:translateY(28px)}
 .js .hero:not(.go) .hero-slogan{opacity:0}
@@ -95,7 +95,7 @@ section.pad{padding:0 var(--pad) clamp(70px,10vw,140px)}
 .big{width:100%;aspect-ratio:16/8.5;object-fit:cover;border-radius:var(--r)}
 .two{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,5vw,64px);padding:clamp(48px,7vw,90px) 0}
 .two p{margin:0 0 16px;font-size:19px}
-.droom{background:var(--ro);border-radius:calc(var(--r) + 8px);padding:clamp(28px,4vw,48px);display:flex;gap:clamp(20px,4vw,40px);align-items:center;margin-bottom:32px}
+.droom{background:var(--ro);border-radius:var(--r);padding:clamp(28px,4vw,48px);display:flex;gap:clamp(20px,4vw,40px);align-items:center;margin-bottom:32px}
 .droom .stamp{flex:none}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .grid2 img{border-radius:var(--r);aspect-ratio:16/10;width:100%;object-fit:cover}
@@ -107,7 +107,7 @@ section.pad{padding:0 var(--pad) clamp(70px,10vw,140px)}
 .about .txt{display:flex;flex-direction:column;gap:20px}
 .about h1{font-size:clamp(42px,6vw,76px)}
 .about p{margin:0;font-size:19px}
-.portrait{background:var(--ro);border-radius:calc(var(--r) + 8px);min-height:520px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:400;text-align:center;padding:20px}
+.portrait{background:var(--ro);border-radius:var(--r);min-height:520px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:400;text-align:center;padding:20px}
 .woorden{background:var(--ro);padding:clamp(50px,7vw,90px) var(--pad);display:flex;flex-direction:column;gap:28px}
 .pills{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .pill{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.035em;font-size:24px;line-height:1;padding:14px 30px 16px;border-radius:999px}
@@ -122,9 +122,9 @@ section.pad{padding:0 var(--pad) clamp(70px,10vw,140px)}
 .contact h1{font-size:clamp(40px,5.4vw,68px)}
 .contact p{margin:0;font-size:19px}
 .contact address{font-style:normal;font-size:17px;font-weight:400;line-height:1.8}
-form.f{background:var(--ro);border-radius:calc(var(--r) + 8px);padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;gap:20px}
+form.f{background:var(--ro);border-radius:var(--r);padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;gap:20px}
 form.f label{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:15px}
-form.f input,form.f textarea{font:400 17px "Albert Sans",sans-serif;color:var(--bo);background:#fff;border:1px solid #cdb99f;border-radius:16px;padding:15px 18px;width:100%}
+form.f input,form.f textarea{font:400 17px "Albert Sans",sans-serif;color:var(--bo);background:#fff;border:1px solid #cdb99f;border-radius:3px;padding:15px 18px;width:100%}
 form.f textarea{min-height:130px;resize:vertical}
 form.f .note{font-size:13px;font-weight:400;margin:0}
 .hp{position:absolute;left:-9999px}
@@ -135,7 +135,7 @@ form.f .note{font-size:13px;font-weight:400;margin:0}
  .grid2{grid-template-columns:1fr}
  .droom{flex-direction:column;align-items:flex-start}
  .menu-btn{display:block}
- .nav{position:absolute;left:var(--pad);right:var(--pad);top:64px;flex-direction:column;align-items:stretch;gap:6px;background:var(--cr);color:var(--bo);border-radius:28px;padding:20px 24px;box-shadow:0 14px 40px rgba(57,21,21,.18);display:none}
+ .nav{position:absolute;left:var(--pad);right:var(--pad);top:64px;flex-direction:column;align-items:stretch;gap:6px;background:var(--cr);color:var(--bo);border-radius:3px;padding:20px 24px;box-shadow:0 14px 40px rgba(57,21,21,.18);display:none}
  .nav.open{display:flex}
  .nav a{padding:10px 0;font-size:17px}
  .nav a.btn{text-align:center;margin-top:6px}
@@ -179,3 +179,80 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .fb-trans img{width:min(240px,55vw);animation:pulse 2.4s ease-in-out infinite}
 .fb-trans.leaving{opacity:1;pointer-events:all;transition:opacity .4s ease}
 html.trans-in .fb-trans{opacity:1;transition:none}
+
+/* logo in de header */
+.brand img{display:block;height:34px;width:auto}
+.brand .on-dark{display:none}
+.on-photo .site-head .brand .on-cream{display:none}
+.on-photo .site-head .brand .on-dark{display:block}
+
+/* projecten: twee grote beelden, rechte hoeken, beschrijving eronder */
+.grid3.werk{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 8px;row-gap:40px!important}
+.werk .card{gap:12px}
+.werk .card .ph,.werk .card img{border-radius:3px}
+.werk .card .ph,.werk .card img{aspect-ratio:1/1}
+.werk .card img{height:100%}
+.werk .ph.leeg{background:var(--sa)}
+.werk .card .meta{flex-direction:column;align-items:flex-start;gap:4px}
+.werk .card .meta strong{font-size:22px}
+.werk .card .meta span{white-space:normal}
+@media(max-width:700px){.grid3.werk{grid-template-columns:1fr}}
+.grid3.werk{padding-left:0;padding-right:0}
+
+/* afsluiter als oranje-rood accentblok */
+section.cta{background:var(--or);padding-top:clamp(80px,10vw,150px)}
+.cta .btn{background:var(--bo);color:var(--cr)}
+.cta .btn:before{background:var(--cr)}
+.cta .btn:hover{background:var(--bo);color:var(--bo)}
+.cta .klein{font-weight:600;font-size:18px;color:var(--bo)}
+.cta .klein-onder{margin:0;font-size:15px;color:var(--bo)}
+
+/* werkwijze als uitklaplijst */
+.werkwijze{display:grid;grid-template-columns:2fr 3fr;gap:clamp(32px,6vw,90px);align-items:start;padding:clamp(70px,10vw,140px) var(--pad) clamp(60px,8vw,120px)}
+.werkwijze .label{font-weight:600;color:var(--or);margin-bottom:14px}
+.werkwijze h2{margin:0;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.035em;font-size:clamp(34px,4vw,54px);line-height:1.08}
+.werkwijze .intro p{max-width:360px}
+.lijst{border-top:1px solid var(--bo)}
+.lijst details{border-bottom:1px solid var(--bo)}
+.lijst summary{display:flex;align-items:center;gap:20px;padding:22px 0;cursor:pointer;list-style:none}
+.lijst summary::-webkit-details-marker{display:none}
+.lijst .n{font-weight:700;font-size:13px;color:var(--or);width:26px}
+.lijst .t{flex:1;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.03em;font-size:clamp(21px,2.2vw,30px)}
+.lijst .plus{width:30px;height:30px;border:1px solid var(--bo);border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.lijst .plus:before{content:"+";font-size:18px;line-height:1}
+.lijst details[open] .plus{background:var(--bo);color:var(--cr)}
+.lijst details[open] .plus:before{content:"×"}
+.lijst p{margin:0;padding:0 50px 24px 46px}
+@media(max-width:800px){.werkwijze{grid-template-columns:1fr}}
+
+/* contact: vertel me je droom */
+.droomform{padding:clamp(40px,6vw,80px) var(--pad) clamp(80px,10vw,140px)}
+.droomform h1{margin:0 0 48px;font-size:clamp(44px,7vw,92px)}
+.droomform .kolommen{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.droomform form.f{display:flex;flex-direction:column;align-items:flex-start;gap:30px;background:none;padding:0;border-radius:0;box-shadow:none}
+.droomform label{width:100%;display:flex;flex-direction:column;gap:8px;font-weight:600}
+.droomform input:not(.hp){width:100%;border:0;border-bottom:1px solid var(--bo);border-radius:0;background:transparent;padding:8px 0;font:inherit;color:var(--bo)}
+.droomform .btn{background:var(--bo);color:var(--cr)}
+.droomform .kolommen>img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+@media(max-width:800px){.droomform .kolommen{grid-template-columns:1fr}}
+
+/* menu: woord oranje i.p.v. streepje */
+.nav a:not(.btn),.nav a:not(.btn):hover,.nav a[aria-current=page]{background:none;border-bottom:0!important}
+.nav a:not(.btn){transition:color .3s}
+.nav a:not(.btn):hover,.nav a:not(.btn)[aria-current=page],.on-photo .nav a:not(.btn):hover{color:var(--or)}
+
+/* projectgalerij */
+.galerij{display:flex;flex-direction:column;gap:8px;margin-bottom:clamp(60px,8vw,110px)}
+.galerij img{display:block;width:100%;height:auto;border-radius:3px}
+.wrap img.big{border-radius:3px}
+
+.soort{margin:clamp(40px,5vw,72px) 0 20px}
+.soort:first-of-type{margin-top:0}
+.soort+.grid3.werk{margin-top:0;padding-top:0;padding-bottom:0}
+.soort:first-of-type{margin-top:24px}
+.blok .soort{margin:clamp(40px,5vw,64px) 0 20px}
+.blok:first-of-type .soort{margin-top:24px}
+.blok .grid3.werk{margin-top:0;padding-top:0;padding-bottom:0}
+.blok:last-of-type{margin-bottom:clamp(60px,8vw,110px)}
+.row-head+.grid3.werk{margin-top:0;padding-top:0}
+.row-head+.grid3.werk{padding-bottom:0}
