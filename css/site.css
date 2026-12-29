@@ -256,3 +256,22 @@ section.cta{background:var(--or);padding-top:clamp(80px,10vw,150px)}
 .blok:last-of-type{margin-bottom:clamp(60px,8vw,110px)}
 .row-head+.grid3.werk{margin-top:0;padding-top:0}
 .row-head+.grid3.werk{padding-bottom:0}
+
+/* persoonlijke droom: klein kaartje over de foto */
+.droomblok{position:relative;height:clamp(520px,55vw,660px);overflow:hidden;background:var(--bo)}
+.droomblok img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.droomblok .tekst{position:absolute;left:var(--pad);bottom:var(--pad);width:min(520px,calc(100% - 2 * var(--pad)));background:var(--bo);color:var(--cr);padding:28px 30px 30px;border-radius:3px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.droomblok .script{color:var(--cr);font-size:15px}
+.droomblok .disp{font-size:clamp(24px,2.4vw,30px);line-height:1.1}
+.droomblok .woord{display:block;color:var(--or);white-space:nowrap;transition:opacity .3s,transform .3s}
+.droomblok .woord.weg{opacity:0;transform:translateY(8px)}
+.droomblok .btn{background:var(--cr);color:var(--bo);font-size:14px;padding:11px 20px;min-height:0}
+.droomblok .tekst,.droomblok .script{color:var(--bo)}
+.droomblok .tekst{background:var(--cr)}
+.droomblok .btn{background:var(--bo);color:var(--cr)}
+.droomblok .tekst{background:none;padding:0;bottom:var(--pad)}
+.droomblok .tekst,.droomblok .script{color:var(--cr)}
+.droomblok .btn{background:var(--cr);color:var(--bo)}
+.droomblok:after{content:"";position:absolute;inset:0;background:linear-gradient(55deg,rgba(35,12,8,.75),rgba(35,12,8,.3) 35%,rgba(35,12,8,0) 55%)}
+.droomblok .tekst{z-index:1}
+@media(max-width:800px){.droomblok:after{background:linear-gradient(0deg,rgba(35,12,8,.88),rgba(35,12,8,.6) 35%,rgba(35,12,8,0) 60%)}}
