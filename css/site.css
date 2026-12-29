@@ -306,3 +306,6 @@ section.cta{background:var(--or);padding-top:clamp(80px,10vw,150px)}
 @media(max-width:640px){.polaroid{padding:12px 12px 52px;margin:0 8px}}
 .pijlknop .hand svg.pijl-smal{display:none}
 @media(max-width:640px){.pijlknop .hand svg.pijl-breed{display:none}.pijlknop .hand svg.pijl-smal{display:block}}
+
+@media(max-width:640px){.cta .pijlknop{margin-top:64px}}
+@media(max-width:360px){.cta .pijlknop .hand{right:calc(100% - 40px)}}
